@@ -1,7 +1,7 @@
 # ⚔️ 深渊试炼 · AbyssTrial
 
 > **免费 2D 暗黑奇幻动作 Roguelite** · 自动战斗 + 走位闪避 + 商店构筑 + 单场景无尽深渊  
-> **本仓库为官方免费发行仓（仅提供打包成品下载，源码不公开）**
+> **本仓库为官方免费发行仓（仅提供打包成品下载）**
 
 [![Latest Release](https://img.shields.io/github/v/release/chenaipd/AbyssTrial-Releases?label=Download%20Latest&color=8a2be2&style=for-the-badge)](https://github.com/chenaipd/AbyssTrial-Releases/releases/latest)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=for-the-badge)
